@@ -70,6 +70,15 @@ footer{padding:0 0 1.6rem;display:flex;justify-content:space-between;gap:.5rem 1
 @media(max-width:39rem){.hero,.grid,.cols{grid-template-columns:minmax(0,1fr)}.portrait{width:min(100%,15rem);justify-self:center}.portrait figcaption{display:flex}.nav{align-items:start;flex-direction:column}.nav ul{gap:0 .15rem}.nav li a{padding-inline:.43rem}.shell{width:calc(100% - 1.5rem)}}
 @media(max-width:22rem){.nav li a{padding-inline:.29rem;font-size:.84rem}}
 @media(forced-colors:active){.mark,.button,.nav li:last-child a{border:1px solid ButtonText}}
+
+/* Decorative raspberry particles stay behind the portrait and copy. */
+.hero{position:relative;isolation:isolate}
+.berry-particles{position:absolute;inset:0;z-index:-1;overflow:hidden;border-radius:inherit;pointer-events:none;background:radial-gradient(ellipse at 89% 4%,#80244544,transparent 54%),radial-gradient(ellipse at 8% 100%,#6020413d,transparent 50%)}
+.berry-particles i{position:absolute;left:var(--x);top:var(--y);width:var(--size);height:var(--size);border-radius:50%;background:#f1739f;opacity:var(--alpha);box-shadow:0 0 .55rem #ef548c99;animation:berry-drift var(--time) ease-in-out var(--delay) infinite alternate}
+.berry-particles i:nth-child(5n){background:#ffb5cc}
+@keyframes berry-drift{from{transform:translate3d(-5px,8px,0)}to{transform:translate3d(8px,-9px,0)}}
+@media(max-width:39rem){.berry-particles i:nth-child(2n){display:none}}
+@media(prefers-reduced-motion:reduce){.berry-particles i{animation:none}}
 </style>
 </head>
 <body id="top">
@@ -82,6 +91,47 @@ footer{padding:0 0 1.6rem;display:flex;justify-content:space-between;gap:.5rem 1
 </header>
 <main class="shell" id="main" tabindex="-1">
 <section class="hero dark" aria-labelledby="hero-heading">
+<div class="berry-particles" aria-hidden="true">
+<i style="--x:3%;--y:12%;--size:5px;--alpha:0.28;--time:9s;--delay:-0s"></i>
+<i style="--x:7%;--y:22%;--size:2px;--alpha:0.40;--time:10s;--delay:-1s"></i>
+<i style="--x:9%;--y:7%;--size:2px;--alpha:0.52;--time:11s;--delay:-2s"></i>
+<i style="--x:15%;--y:12%;--size:3px;--alpha:0.64;--time:12s;--delay:-3s"></i>
+<i style="--x:21%;--y:7%;--size:2px;--alpha:0.76;--time:13s;--delay:-4s"></i>
+<i style="--x:27%;--y:16%;--size:2px;--alpha:0.28;--time:14s;--delay:-5s"></i>
+<i style="--x:36%;--y:9%;--size:3px;--alpha:0.40;--time:15s;--delay:-6s"></i>
+<i style="--x:45%;--y:6%;--size:2px;--alpha:0.52;--time:9s;--delay:-7s"></i>
+<i style="--x:50%;--y:14%;--size:2px;--alpha:0.64;--time:10s;--delay:-8s"></i>
+<i style="--x:57%;--y:9%;--size:5px;--alpha:0.76;--time:11s;--delay:-9s"></i>
+<i style="--x:63%;--y:5%;--size:2px;--alpha:0.28;--time:12s;--delay:-10s"></i>
+<i style="--x:75%;--y:7%;--size:2px;--alpha:0.40;--time:13s;--delay:-0s"></i>
+<i style="--x:89%;--y:9%;--size:3px;--alpha:0.52;--time:14s;--delay:-1s"></i>
+<i style="--x:95%;--y:6%;--size:2px;--alpha:0.64;--time:15s;--delay:-2s"></i>
+<i style="--x:97%;--y:15%;--size:2px;--alpha:0.76;--time:9s;--delay:-3s"></i>
+<i style="--x:92%;--y:26%;--size:3px;--alpha:0.28;--time:10s;--delay:-4s"></i>
+<i style="--x:97%;--y:38%;--size:2px;--alpha:0.40;--time:11s;--delay:-5s"></i>
+<i style="--x:94%;--y:51%;--size:2px;--alpha:0.52;--time:12s;--delay:-6s"></i>
+<i style="--x:97%;--y:65%;--size:5px;--alpha:0.64;--time:13s;--delay:-7s"></i>
+<i style="--x:91%;--y:81%;--size:2px;--alpha:0.76;--time:14s;--delay:-8s"></i>
+<i style="--x:97%;--y:92%;--size:2px;--alpha:0.28;--time:15s;--delay:-9s"></i>
+<i style="--x:86%;--y:91%;--size:3px;--alpha:0.40;--time:9s;--delay:-10s"></i>
+<i style="--x:76%;--y:96%;--size:2px;--alpha:0.52;--time:10s;--delay:-0s"></i>
+<i style="--x:66%;--y:94%;--size:2px;--alpha:0.64;--time:11s;--delay:-1s"></i>
+<i style="--x:56%;--y:88%;--size:3px;--alpha:0.76;--time:12s;--delay:-2s"></i>
+<i style="--x:49%;--y:96%;--size:2px;--alpha:0.28;--time:13s;--delay:-3s"></i>
+<i style="--x:41%;--y:85%;--size:2px;--alpha:0.40;--time:14s;--delay:-4s"></i>
+<i style="--x:34%;--y:93%;--size:5px;--alpha:0.52;--time:15s;--delay:-5s"></i>
+<i style="--x:26%;--y:90%;--size:2px;--alpha:0.64;--time:9s;--delay:-6s"></i>
+<i style="--x:18%;--y:97%;--size:2px;--alpha:0.76;--time:10s;--delay:-7s"></i>
+<i style="--x:10%;--y:90%;--size:3px;--alpha:0.28;--time:11s;--delay:-8s"></i>
+<i style="--x:5%;--y:83%;--size:2px;--alpha:0.40;--time:12s;--delay:-9s"></i>
+<i style="--x:3%;--y:71%;--size:2px;--alpha:0.52;--time:13s;--delay:-10s"></i>
+<i style="--x:7%;--y:63%;--size:3px;--alpha:0.64;--time:14s;--delay:-0s"></i>
+<i style="--x:3%;--y:50%;--size:2px;--alpha:0.76;--time:15s;--delay:-1s"></i>
+<i style="--x:7%;--y:37%;--size:2px;--alpha:0.28;--time:9s;--delay:-2s"></i>
+<i style="--x:54%;--y:30%;--size:5px;--alpha:0.40;--time:10s;--delay:-3s"></i>
+<i style="--x:52%;--y:65%;--size:2px;--alpha:0.52;--time:11s;--delay:-4s"></i>
+<i style="--x:61%;--y:56%;--size:2px;--alpha:0.64;--time:12s;--delay:-5s"></i>
+</div>
 <div>
 <p class="availability">Open to work in Oslo</p>
 <h1 id="hero-heading">Back-end development. <span>Data electronics.</span></h1>
